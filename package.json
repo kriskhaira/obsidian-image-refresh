@@ -1,12 +1,12 @@
 {
 	"name": "obsidian-image-refresh",
-	"version": "1.2.1",
+	"version": "1.3.0",
 	"description": "Redraw embedded images in open Obsidian notes when the file changes on disk.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
 		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
-		"test": "node --experimental-strip-types test/match.test.ts"
+		"test": "node --experimental-strip-types test/match.test.ts && node --experimental-strip-types test/photos.test.ts"
 	},
 	"author": "Kris Khaira",
 	"license": "MIT",
